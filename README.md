@@ -12,7 +12,6 @@ Desenvolvo sistemas para operações de logística e frete. Vim da operação: a
 
 - [Um rastreador de remessas internacionais](https://github.com/marciobarbarulo10-oss/fedex-awb-tracker) que consulta a transportadora sozinho, avisa quando uma carga trava na alfândega e entrega o relatório pronto em Excel. Nasceu de uma operação de importação em que tudo isso era feito à mão.
 - [Uma ferramenta que avalia o próprio perfil profissional](https://github.com/marciobarbarulo10-oss/vitrine) no LinkedIn e no GitHub, compara com vagas reais e transforma o que falta em uma tarefa curta por dia.
-- [Um app para quem vai cuidar de um pet pela primeira vez](https://github.com/marciobarbarulo10-oss/petfirst-app), com carteira de vacinação e cálculo de alimentação.
 
 ### De onde venho
 
