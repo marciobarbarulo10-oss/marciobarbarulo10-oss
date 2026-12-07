@@ -1,25 +1,30 @@
 # Márcio Beraldo
 
-Desenvolvo sistemas para operações de logística e frete. Vim da operação: antes de programar, eu fazia o trabalho que hoje automatizo.
+Desenvolvo software com IA. Conduzo o desenvolvimento de sistemas em Python, Flask e PostgreSQL com agentes do Claude Code: defino as regras de negócio, distribuo as tarefas entre os agentes, reviso o que é entregue e publico a aplicação na AWS.
 
-### No que estou trabalhando agora
+Antes de programar, trabalhei com importação e logística. É desse lado que vêm os problemas que eu resolvo hoje.
 
-- Sistemas internos de uma transportadora: cotação, oferta de frete ao motorista e acompanhamento da operação.
-- Um atendimento por WhatsApp para motoristas, com regras claras de cadastro, oferta e reserva de cargas.
-- Graduação em Engenharia de Software.
+### No que estou trabalhando
 
-### O que já construí
+- A plataforma interna de gestão de frete de uma transportadora, organizada em módulos que acompanham a operação da cotação à entrega.
+- Uma central de execução que distribui listas de tarefas entre agentes do Claude Code, com sessões em paralelo e acompanhamento de progresso e consumo.
+- Graduação em Engenharia de Software e a formação Python Fundamentals da DIO.
 
-- [Um rastreador de remessas internacionais](https://github.com/marciobarbarulo10-oss/fedex-awb-tracker) que consulta a transportadora sozinho, avisa quando uma carga trava na alfândega e entrega o relatório pronto em Excel. Nasceu de uma operação de importação em que tudo isso era feito à mão.
-- [Uma ferramenta que avalia o próprio perfil profissional](https://github.com/marciobarbarulo10-oss/vitrine) no LinkedIn e no GitHub, compara com vagas reais e transforma o que falta em uma tarefa curta por dia.
+### Projetos públicos
 
-### De onde venho
+- [vitrine](https://github.com/marciobarbarulo10-oss/vitrine): skill do Claude Code com motor de nota em Python. Mede o perfil no LinkedIn e no GitHub, compara com vagas reais e transforma o que falta em uma tarefa curta por dia. Tem testes automatizados e licença MIT.
+- [fedex-awb-tracker](https://github.com/marciobarbarulo10-oss/fedex-awb-tracker): rastreia remessas internacionais pela API da FedEx, avisa quando uma carga trava na alfândega e entrega o relatório pronto em Excel. Nasceu de uma operação de importação em que tudo isso era feito à mão.
+- [Dio.me](https://github.com/marciobarbarulo10-oss/Dio.me): exercícios da formação Python Fundamentals, de tipos de dados e strings até listas e tuplas.
 
-Trabalhei com importação em ambiente regulado, cadeia fria em laboratório e expedição de e-commerce. Hoje cuido de cotações, contratação de motoristas, emissão de CT-e, CIOT e MDF-e e acompanhamento das cargas até a entrega, e escrevo o software que essa rotina pede.
+### Como eu trabalho
 
-### Com o que trabalho
+- Os agentes escrevem boa parte do código; eu decido o que eles fazem, em que ordem e o que vai para produção.
+- Nenhuma entrega vai para produção sem a minha revisão.
+- Código versionado no GitHub e publicado na AWS (Elastic Beanstalk).
 
-Python, SQL, APIs REST, JavaScript, React Native, HTML e CSS, AWS, Git.
+### Ferramentas
+
+Python, Flask, PostgreSQL, SQL, APIs REST, Claude Code, AWS (Elastic Beanstalk), Git e GitHub, pandas, openpyxl.
 
 ### Contato
 
